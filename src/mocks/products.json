@@ -1,0 +1,1220 @@
+[
+  {
+    "id": 1,
+    "title": "Amazon Echo Dot Smart Speaker",
+    "brand": "Amazon",
+    "category": "Smart Home",
+    "description": "Amazon Echo Dot Smart Speaker. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 49.99,
+    "amount": 12,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(0%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C25%25%2C35%25)%22%3EEcho%20Dot%20Smart%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(180%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C25%25%2C35%25)%22%3EEcho%20Dot%20Smart%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Apple iPhone 14 Pro",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "description": "Apple iPhone 14 Pro. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 799.99,
+    "amount": 19,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(37%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C25%25%2C35%25)%22%3EiPhone%2014%20Pro%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(217%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C25%25%2C35%25)%22%3EiPhone%2014%20Pro%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Aquaguard Aura RO+UV Water Purifier",
+    "brand": "Aquaguard",
+    "category": "Water Purifiers",
+    "description": "Aquaguard Aura RO+UV Water Purifier. Mock product in the Water Purifiers category. The original API data is not available.",
+    "price": 159.99,
+    "amount": 26,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(74%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C25%25%2C35%25)%22%3EAura%20RO%2BUV%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(254%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C25%25%2C35%25)%22%3EAura%20RO%2BUV%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 4,
+    "title": "BenQ GW2480 24 Inch IPS Monitor",
+    "brand": "BenQ",
+    "category": "Monitors",
+    "description": "BenQ GW2480 24 Inch IPS Monitor. Mock product in the Monitors category. The original API data is not available.",
+    "price": 229.99,
+    "amount": 33,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(111%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C25%25%2C35%25)%22%3EGW2480%2024%20Inch%20IPS%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(291%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C25%25%2C35%25)%22%3EGW2480%2024%20Inch%20IPS%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 5,
+    "title": "Blaupunkt CyberSound 43 Inch Smart TV",
+    "brand": "Blaupunkt",
+    "category": "Televisions",
+    "description": "Blaupunkt CyberSound 43 Inch Smart TV. Mock product in the Televisions category. The original API data is not available.",
+    "price": 279.99,
+    "amount": 40,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(148%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C25%25%2C35%25)%22%3ECyberSound%2043%20Inch%20Smart%20TV%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(328%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C25%25%2C35%25)%22%3ECyberSound%2043%20Inch%20Smart%20TV%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 6,
+    "title": "Bosch Serie 4 Dishwasher",
+    "brand": "Bosch",
+    "category": "Home Appliances",
+    "description": "Bosch Serie 4 Dishwasher. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 399.99,
+    "amount": 7,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(185%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C25%25%2C35%25)%22%3ESerie%204%20Dishwasher%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(5%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C25%25%2C35%25)%22%3ESerie%204%20Dishwasher%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 7,
+    "title": "Boat Rockerz 450 Wireless Headphones",
+    "brand": "Boat",
+    "category": "Audio",
+    "description": "Boat Rockerz 450 Wireless Headphones. Mock product in the Audio category. The original API data is not available.",
+    "price": 29.99,
+    "amount": 14,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(222%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C25%25%2C35%25)%22%3ERockerz%20450%20Wireless%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(42%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C25%25%2C35%25)%22%3ERockerz%20450%20Wireless%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 8,
+    "title": "Boompods Aquapod Waterproof Speaker",
+    "brand": "Boompods",
+    "category": "Audio",
+    "description": "Boompods Aquapod Waterproof Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 39.99,
+    "amount": 21,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(259%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C25%25%2C35%25)%22%3EAquapod%20Waterproof%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(79%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C25%25%2C35%25)%22%3EAquapod%20Waterproof%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 9,
+    "title": "Croma 1.5 Ton Split Air Conditioner",
+    "brand": "Croma",
+    "category": "Home Appliances",
+    "description": "Croma 1.5 Ton Split Air Conditioner. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 99.99,
+    "amount": 28,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(296%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C25%25%2C35%25)%22%3E1.5%20Ton%20Split%20Air%20Conditioner%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(116%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C25%25%2C35%25)%22%3E1.5%20Ton%20Split%20Air%20Conditioner%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 10,
+    "title": "Environics Envirochip Radiation Protector",
+    "brand": "Environics",
+    "category": "Wellness",
+    "description": "Environics Envirochip Radiation Protector. Mock product in the Wellness category. The original API data is not available.",
+    "price": 69.99,
+    "amount": 35,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(333%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C25%25%2C35%25)%22%3EEnvirochip%20Radiation%20Protector%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(153%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C25%25%2C35%25)%22%3EEnvirochip%20Radiation%20Protector%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 11,
+    "title": "Faber Hood Orient Kitchen Chimney",
+    "brand": "Faber",
+    "category": "Kitchen",
+    "description": "Faber Hood Orient Kitchen Chimney. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 189.99,
+    "amount": 42,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(10%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C25%25%2C35%25)%22%3EHood%20Orient%20Kitchen%20Chimney%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(190%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C25%25%2C35%25)%22%3EHood%20Orient%20Kitchen%20Chimney%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 12,
+    "title": "Haier Double Door Refrigerator 258L",
+    "brand": "Haier",
+    "category": "Home Appliances",
+    "description": "Haier Double Door Refrigerator 258L. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 329.99,
+    "amount": 9,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(47%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C25%25%2C35%25)%22%3EDouble%20Door%20Refrigerator%20258L%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(227%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C25%25%2C35%25)%22%3EDouble%20Door%20Refrigerator%20258L%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 13,
+    "title": "Harman Kardon Onyx Studio 7 Speaker",
+    "brand": "Harman",
+    "category": "Audio",
+    "description": "Harman Kardon Onyx Studio 7 Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 199.99,
+    "amount": 16,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(84%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C25%25%2C35%25)%22%3EKardon%20Onyx%20Studio%207%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(264%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C25%25%2C35%25)%22%3EKardon%20Onyx%20Studio%207%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 14,
+    "title": "Havells Instanio Water Heater",
+    "brand": "Havells",
+    "category": "Home Appliances",
+    "description": "Havells Instanio Water Heater. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 59.99,
+    "amount": 23,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(121%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C25%25%2C35%25)%22%3EInstanio%20Water%20Heater%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(301%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C25%25%2C35%25)%22%3EInstanio%20Water%20Heater%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 15,
+    "title": "Huawei P50 Pro Smartphone",
+    "brand": "Huawei",
+    "category": "Smartphones",
+    "description": "Huawei P50 Pro Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 499.99,
+    "amount": 30,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(158%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C25%25%2C35%25)%22%3EP50%20Pro%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(338%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C25%25%2C35%25)%22%3EP50%20Pro%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 16,
+    "title": "JBL Flip 6 Portable Speaker",
+    "brand": "JBL",
+    "category": "Audio",
+    "description": "JBL Flip 6 Portable Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 89.99,
+    "amount": 37,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(195%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C25%25%2C35%25)%22%3EFlip%206%20Portable%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(15%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C25%25%2C35%25)%22%3EFlip%206%20Portable%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 17,
+    "title": "Jabra Elite 75t True Wireless Earbuds",
+    "brand": "Jabra",
+    "category": "Audio",
+    "description": "Jabra Elite 75t True Wireless Earbuds. Mock product in the Audio category. The original API data is not available.",
+    "price": 119.99,
+    "amount": 44,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(232%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C25%25%2C35%25)%22%3EElite%2075t%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(52%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C25%25%2C35%25)%22%3EElite%2075t%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 18,
+    "title": "LG OLED C2 55 Inch TV",
+    "brand": "LG",
+    "category": "Televisions",
+    "description": "LG OLED C2 55 Inch TV. Mock product in the Televisions category. The original API data is not available.",
+    "price": 899.99,
+    "amount": 11,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(269%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C25%25%2C35%25)%22%3EOLED%20C2%2055%20Inch%20TV%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(89%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C25%25%2C35%25)%22%3EOLED%20C2%2055%20Inch%20TV%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 19,
+    "title": "Mi Smart Band 7",
+    "brand": "Mi",
+    "category": "Smart Home",
+    "description": "Mi Smart Band 7. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 35.99,
+    "amount": 18,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(306%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C25%25%2C35%25)%22%3ESmart%20Band%207%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(126%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C25%25%2C35%25)%22%3ESmart%20Band%207%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 20,
+    "title": "Nokia G21 Smartphone",
+    "brand": "Nokia",
+    "category": "Smartphones",
+    "description": "Nokia G21 Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 199.99,
+    "amount": 25,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(343%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C25%25%2C35%25)%22%3EG21%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(163%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C25%25%2C35%25)%22%3EG21%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 21,
+    "title": "OnePlus 11 5G Smartphone",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "description": "OnePlus 11 5G Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 549.99,
+    "amount": 32,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(20%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C25%25%2C35%25)%22%3E11%205G%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(200%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C25%25%2C35%25)%22%3E11%205G%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 22,
+    "title": "Philips Air Fryer HD9252",
+    "brand": "Philips",
+    "category": "Home Appliances",
+    "description": "Philips Air Fryer HD9252. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 79.99,
+    "amount": 39,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(57%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C25%25%2C35%25)%22%3EAir%20Fryer%20HD9252%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(237%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C25%25%2C35%25)%22%3EAir%20Fryer%20HD9252%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 23,
+    "title": "Portronics Toad 23 Wireless Mouse",
+    "brand": "Portronics",
+    "category": "Accessories",
+    "description": "Portronics Toad 23 Wireless Mouse. Mock product in the Accessories category. The original API data is not available.",
+    "price": 19.99,
+    "amount": 6,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(94%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C25%25%2C35%25)%22%3EToad%2023%20Wireless%20Mouse%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(274%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C25%25%2C35%25)%22%3EToad%2023%20Wireless%20Mouse%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 24,
+    "title": "Realme GT Neo 3 Smartphone",
+    "brand": "Realme",
+    "category": "Smartphones",
+    "description": "Realme GT Neo 3 Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 249.99,
+    "amount": 13,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(131%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C25%25%2C35%25)%22%3EGT%20Neo%203%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(311%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C25%25%2C35%25)%22%3EGT%20Neo%203%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 25,
+    "title": "Samsung Galaxy S23 Ultra",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy S23 Ultra. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 699.99,
+    "amount": 20,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(168%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C25%25%2C35%25)%22%3EGalaxy%20S23%20Ultra%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(348%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C25%25%2C35%25)%22%3EGalaxy%20S23%20Ultra%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 26,
+    "title": "Skullcandy Crusher Evo Headphones",
+    "brand": "Skullcandy",
+    "category": "Audio",
+    "description": "Skullcandy Crusher Evo Headphones. Mock product in the Audio category. The original API data is not available.",
+    "price": 59.99,
+    "amount": 27,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(205%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C25%25%2C35%25)%22%3ECrusher%20Evo%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(25%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C25%25%2C35%25)%22%3ECrusher%20Evo%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 27,
+    "title": "SoundLogic XT Wireless Party Speaker",
+    "brand": "SoundLogic",
+    "category": "Audio",
+    "description": "SoundLogic XT Wireless Party Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 25.99,
+    "amount": 34,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(242%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C25%25%2C35%25)%22%3EXT%20Wireless%20Party%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(62%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C25%25%2C35%25)%22%3EXT%20Wireless%20Party%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 28,
+    "title": "Wonderchef Nutri-Blend Mixer Grinder",
+    "brand": "Wonderchef",
+    "category": "Kitchen",
+    "description": "Wonderchef Nutri-Blend Mixer Grinder. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 45.99,
+    "amount": 41,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(279%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C25%25%2C35%25)%22%3ENutri-Blend%20Mixer%20Grinder%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(99%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C25%25%2C35%25)%22%3ENutri-Blend%20Mixer%20Grinder%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 29,
+    "title": "Xiaomi 13 Pro Smartphone",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Xiaomi 13 Pro Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 399.99,
+    "amount": 8,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(316%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C25%25%2C35%25)%22%3E13%20Pro%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(136%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C25%25%2C35%25)%22%3E13%20Pro%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 30,
+    "title": "Amazon Fire TV Stick 4K",
+    "brand": "Amazon",
+    "category": "Smart Home",
+    "description": "Amazon Fire TV Stick 4K. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 29.99,
+    "amount": 15,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(0%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C25%25%2C35%25)%22%3EFire%20TV%20Stick%204K%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(180%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C25%25%2C35%25)%22%3EFire%20TV%20Stick%204K%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 31,
+    "title": "Apple MacBook Air M2",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "description": "Apple MacBook Air M2. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 479.99,
+    "amount": 22,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(37%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C25%25%2C35%25)%22%3EMacBook%20Air%20M2%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(217%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C25%25%2C35%25)%22%3EMacBook%20Air%20M2%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 32,
+    "title": "Aquaguard Marvel NXT Water Purifier",
+    "brand": "Aquaguard",
+    "category": "Water Purifiers",
+    "description": "Aquaguard Marvel NXT Water Purifier. Mock product in the Water Purifiers category. The original API data is not available.",
+    "price": 95.99,
+    "amount": 29,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(74%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C25%25%2C35%25)%22%3EMarvel%20NXT%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(254%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C25%25%2C35%25)%22%3EMarvel%20NXT%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 33,
+    "title": "BenQ EX2710 Gaming Monitor",
+    "brand": "BenQ",
+    "category": "Monitors",
+    "description": "BenQ EX2710 Gaming Monitor. Mock product in the Monitors category. The original API data is not available.",
+    "price": 137.99,
+    "amount": 36,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(111%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C25%25%2C35%25)%22%3EEX2710%20Gaming%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(291%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C25%25%2C35%25)%22%3EEX2710%20Gaming%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 34,
+    "title": "Blaupunkt SBW100 Soundbar",
+    "brand": "Blaupunkt",
+    "category": "Televisions",
+    "description": "Blaupunkt SBW100 Soundbar. Mock product in the Televisions category. The original API data is not available.",
+    "price": 167.99,
+    "amount": 43,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(148%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C25%25%2C35%25)%22%3ESBW100%20Soundbar%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(328%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C25%25%2C35%25)%22%3ESBW100%20Soundbar%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 35,
+    "title": "Bosch Front Load Washing Machine 7kg",
+    "brand": "Bosch",
+    "category": "Home Appliances",
+    "description": "Bosch Front Load Washing Machine 7kg. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 239.99,
+    "amount": 10,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(185%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C25%25%2C35%25)%22%3EFront%20Load%20Washing%20Machine%207kg%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(5%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C25%25%2C35%25)%22%3EFront%20Load%20Washing%20Machine%207kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 36,
+    "title": "Boat Airdopes 141 Earbuds",
+    "brand": "Boat",
+    "category": "Audio",
+    "description": "Boat Airdopes 141 Earbuds. Mock product in the Audio category. The original API data is not available.",
+    "price": 17.99,
+    "amount": 17,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(222%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C25%25%2C35%25)%22%3EAirdopes%20141%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(42%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C25%25%2C35%25)%22%3EAirdopes%20141%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 37,
+    "title": "Boompods Bassline True Wireless Earbuds",
+    "brand": "Boompods",
+    "category": "Audio",
+    "description": "Boompods Bassline True Wireless Earbuds. Mock product in the Audio category. The original API data is not available.",
+    "price": 23.99,
+    "amount": 24,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(259%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C25%25%2C35%25)%22%3EBassline%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(79%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C25%25%2C35%25)%22%3EBassline%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 38,
+    "title": "Croma 32 Inch HD Ready LED TV",
+    "brand": "Croma",
+    "category": "Home Appliances",
+    "description": "Croma 32 Inch HD Ready LED TV. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 59.99,
+    "amount": 31,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(296%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C25%25%2C35%25)%22%3E32%20Inch%20HD%20Ready%20LED%20TV%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(116%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C25%25%2C35%25)%22%3E32%20Inch%20HD%20Ready%20LED%20TV%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 39,
+    "title": "Environics Enviroglobe Home Harmonizer",
+    "brand": "Environics",
+    "category": "Wellness",
+    "description": "Environics Enviroglobe Home Harmonizer. Mock product in the Wellness category. The original API data is not available.",
+    "price": 41.99,
+    "amount": 38,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(333%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C25%25%2C35%25)%22%3EEnviroglobe%20Home%20Harmonizer%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(153%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C25%25%2C35%25)%22%3EEnviroglobe%20Home%20Harmonizer%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 40,
+    "title": "Faber Glass Top 3 Burner Gas Stove",
+    "brand": "Faber",
+    "category": "Kitchen",
+    "description": "Faber Glass Top 3 Burner Gas Stove. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 113.99,
+    "amount": 5,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(10%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C25%25%2C35%25)%22%3EGlass%20Top%203%20Burner%20Gas%20Stove%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(190%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C25%25%2C35%25)%22%3EGlass%20Top%203%20Burner%20Gas%20Stove%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 41,
+    "title": "Haier Top Load Washing Machine 6kg",
+    "brand": "Haier",
+    "category": "Home Appliances",
+    "description": "Haier Top Load Washing Machine 6kg. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 197.99,
+    "amount": 12,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(47%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C25%25%2C35%25)%22%3ETop%20Load%20Washing%20Machine%206kg%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(227%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C25%25%2C35%25)%22%3ETop%20Load%20Washing%20Machine%206kg%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 42,
+    "title": "Harman Kardon Aura Studio 3",
+    "brand": "Harman",
+    "category": "Audio",
+    "description": "Harman Kardon Aura Studio 3. Mock product in the Audio category. The original API data is not available.",
+    "price": 119.99,
+    "amount": 19,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(84%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C25%25%2C35%25)%22%3EKardon%20Aura%20Studio%203%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(264%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C25%25%2C35%25)%22%3EKardon%20Aura%20Studio%203%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 43,
+    "title": "Havells Stealth Air Ceiling Fan",
+    "brand": "Havells",
+    "category": "Home Appliances",
+    "description": "Havells Stealth Air Ceiling Fan. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 35.99,
+    "amount": 26,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(121%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C25%25%2C35%25)%22%3EStealth%20Air%20Ceiling%20Fan%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(301%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C25%25%2C35%25)%22%3EStealth%20Air%20Ceiling%20Fan%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 44,
+    "title": "Huawei MatePad 11 Tablet",
+    "brand": "Huawei",
+    "category": "Smartphones",
+    "description": "Huawei MatePad 11 Tablet. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 299.99,
+    "amount": 33,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(158%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C25%25%2C35%25)%22%3EMatePad%2011%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(338%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C25%25%2C35%25)%22%3EMatePad%2011%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 45,
+    "title": "JBL Tune 760NC Headphones",
+    "brand": "JBL",
+    "category": "Audio",
+    "description": "JBL Tune 760NC Headphones. Mock product in the Audio category. The original API data is not available.",
+    "price": 53.99,
+    "amount": 40,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(195%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C25%25%2C35%25)%22%3ETune%20760NC%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(15%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C25%25%2C35%25)%22%3ETune%20760NC%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 46,
+    "title": "Jabra Evolve2 65 Headset",
+    "brand": "Jabra",
+    "category": "Audio",
+    "description": "Jabra Evolve2 65 Headset. Mock product in the Audio category. The original API data is not available.",
+    "price": 71.99,
+    "amount": 7,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(232%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C25%25%2C35%25)%22%3EEvolve2%2065%20Headset%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(52%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C25%25%2C35%25)%22%3EEvolve2%2065%20Headset%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 47,
+    "title": "LG UltraGear 27 Inch Gaming Monitor",
+    "brand": "LG",
+    "category": "Televisions",
+    "description": "LG UltraGear 27 Inch Gaming Monitor. Mock product in the Televisions category. The original API data is not available.",
+    "price": 539.99,
+    "amount": 14,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(269%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C25%25%2C35%25)%22%3EUltraGear%2027%20Inch%20Gaming%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(89%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C25%25%2C35%25)%22%3EUltraGear%2027%20Inch%20Gaming%20Monitor%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 48,
+    "title": "Mi Robot Vacuum Mop 2",
+    "brand": "Mi",
+    "category": "Smart Home",
+    "description": "Mi Robot Vacuum Mop 2. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 21.99,
+    "amount": 21,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(306%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C25%25%2C35%25)%22%3ERobot%20Vacuum%20Mop%202%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(126%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C25%25%2C35%25)%22%3ERobot%20Vacuum%20Mop%202%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 49,
+    "title": "Nokia T20 Tablet",
+    "brand": "Nokia",
+    "category": "Smartphones",
+    "description": "Nokia T20 Tablet. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 119.99,
+    "amount": 28,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(343%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C25%25%2C35%25)%22%3ET20%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(163%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C25%25%2C35%25)%22%3ET20%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 50,
+    "title": "OnePlus Nord CE 3 Lite",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "description": "OnePlus Nord CE 3 Lite. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 329.99,
+    "amount": 35,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(20%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C25%25%2C35%25)%22%3ENord%20CE%203%20Lite%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(200%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C25%25%2C35%25)%22%3ENord%20CE%203%20Lite%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 51,
+    "title": "Philips Series 5000 Beard Trimmer",
+    "brand": "Philips",
+    "category": "Home Appliances",
+    "description": "Philips Series 5000 Beard Trimmer. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 47.99,
+    "amount": 42,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(57%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C25%25%2C35%25)%22%3ESeries%205000%20Beard%20Trimmer%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(237%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C25%25%2C35%25)%22%3ESeries%205000%20Beard%20Trimmer%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 52,
+    "title": "Portronics SoundDrum Bluetooth Speaker",
+    "brand": "Portronics",
+    "category": "Accessories",
+    "description": "Portronics SoundDrum Bluetooth Speaker. Mock product in the Accessories category. The original API data is not available.",
+    "price": 11.99,
+    "amount": 9,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(94%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C25%25%2C35%25)%22%3ESoundDrum%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(274%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C25%25%2C35%25)%22%3ESoundDrum%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 53,
+    "title": "Realme Narzo 50 Smartphone",
+    "brand": "Realme",
+    "category": "Smartphones",
+    "description": "Realme Narzo 50 Smartphone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 149.99,
+    "amount": 16,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(131%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C25%25%2C35%25)%22%3ENarzo%2050%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(311%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C25%25%2C35%25)%22%3ENarzo%2050%20Smartphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 54,
+    "title": "Samsung Galaxy Tab S8 Tablet",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy Tab S8 Tablet. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 419.99,
+    "amount": 23,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(168%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C25%25%2C35%25)%22%3EGalaxy%20Tab%20S8%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(348%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C25%25%2C35%25)%22%3EGalaxy%20Tab%20S8%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 55,
+    "title": "Skullcandy Indy ANC True Wireless Earbuds",
+    "brand": "Skullcandy",
+    "category": "Audio",
+    "description": "Skullcandy Indy ANC True Wireless Earbuds. Mock product in the Audio category. The original API data is not available.",
+    "price": 35.99,
+    "amount": 30,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(205%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C25%25%2C35%25)%22%3EIndy%20ANC%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(25%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C25%25%2C35%25)%22%3EIndy%20ANC%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 56,
+    "title": "SoundLogic Bluetooth Shower Speaker",
+    "brand": "SoundLogic",
+    "category": "Audio",
+    "description": "SoundLogic Bluetooth Shower Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 15.99,
+    "amount": 37,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(242%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C25%25%2C35%25)%22%3EBluetooth%20Shower%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(62%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C25%25%2C35%25)%22%3EBluetooth%20Shower%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 57,
+    "title": "Wonderchef Granite Cookware Set",
+    "brand": "Wonderchef",
+    "category": "Kitchen",
+    "description": "Wonderchef Granite Cookware Set. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 27.99,
+    "amount": 44,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(279%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C25%25%2C35%25)%22%3EGranite%20Cookware%20Set%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(99%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C25%25%2C35%25)%22%3EGranite%20Cookware%20Set%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 58,
+    "title": "Xiaomi Redmi Note 12",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Xiaomi Redmi Note 12. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 239.99,
+    "amount": 11,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(316%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C25%25%2C35%25)%22%3ERedmi%20Note%2012%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(136%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C25%25%2C35%25)%22%3ERedmi%20Note%2012%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 59,
+    "title": "Amazon Kindle Paperwhite E-Reader",
+    "brand": "Amazon",
+    "category": "Smart Home",
+    "description": "Amazon Kindle Paperwhite E-Reader. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 17.99,
+    "amount": 18,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(0%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(0%2C25%25%2C35%25)%22%3EKindle%20Paperwhite%20E-Reader%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(180%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C45%25%2C30%25)%22%3EAmazon%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(180%2C25%25%2C35%25)%22%3EKindle%20Paperwhite%20E-Reader%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 60,
+    "title": "Apple AirPods Pro 2",
+    "brand": "Apple",
+    "category": "Smartphones",
+    "description": "Apple AirPods Pro 2. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 280.99,
+    "amount": 25,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(37%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(37%2C25%25%2C35%25)%22%3EAirPods%20Pro%202%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(217%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C45%25%2C30%25)%22%3EApple%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(217%2C25%25%2C35%25)%22%3EAirPods%20Pro%202%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 61,
+    "title": "Aquaguard Sure Delight Water Purifier",
+    "brand": "Aquaguard",
+    "category": "Water Purifiers",
+    "description": "Aquaguard Sure Delight Water Purifier. Mock product in the Water Purifiers category. The original API data is not available.",
+    "price": 56.99,
+    "amount": 32,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(74%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(74%2C25%25%2C35%25)%22%3ESure%20Delight%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(254%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C45%25%2C30%25)%22%3EAquaguard%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(254%2C25%25%2C35%25)%22%3ESure%20Delight%20Water%20Purifier%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 62,
+    "title": "BenQ TH585 Home Projector",
+    "brand": "BenQ",
+    "category": "Monitors",
+    "description": "BenQ TH585 Home Projector. Mock product in the Monitors category. The original API data is not available.",
+    "price": 80.99,
+    "amount": 39,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(111%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(111%2C25%25%2C35%25)%22%3ETH585%20Home%20Projector%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(291%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C45%25%2C30%25)%22%3EBenQ%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(291%2C25%25%2C35%25)%22%3ETH585%20Home%20Projector%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 63,
+    "title": "Blaupunkt BTW Air True Wireless Earbuds",
+    "brand": "Blaupunkt",
+    "category": "Televisions",
+    "description": "Blaupunkt BTW Air True Wireless Earbuds. Mock product in the Televisions category. The original API data is not available.",
+    "price": 98.99,
+    "amount": 6,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(148%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(148%2C25%25%2C35%25)%22%3EBTW%20Air%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(328%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C45%25%2C30%25)%22%3EBlaupunkt%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(328%2C25%25%2C35%25)%22%3EBTW%20Air%20True%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 64,
+    "title": "Bosch TrueMixx Mixer Grinder",
+    "brand": "Bosch",
+    "category": "Home Appliances",
+    "description": "Bosch TrueMixx Mixer Grinder. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 140.99,
+    "amount": 13,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(185%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(185%2C25%25%2C35%25)%22%3ETrueMixx%20Mixer%20Grinder%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(5%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C45%25%2C30%25)%22%3EBosch%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(5%2C25%25%2C35%25)%22%3ETrueMixx%20Mixer%20Grinder%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 65,
+    "title": "Boat Stone 650 Bluetooth Speaker",
+    "brand": "Boat",
+    "category": "Audio",
+    "description": "Boat Stone 650 Bluetooth Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 10.99,
+    "amount": 20,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(222%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(222%2C25%25%2C35%25)%22%3EStone%20650%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(42%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C45%25%2C30%25)%22%3EBoat%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(42%2C25%25%2C35%25)%22%3EStone%20650%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 66,
+    "title": "Boompods Headpods Pro Headphones",
+    "brand": "Boompods",
+    "category": "Audio",
+    "description": "Boompods Headpods Pro Headphones. Mock product in the Audio category. The original API data is not available.",
+    "price": 14.99,
+    "amount": 27,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(259%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(259%2C25%25%2C35%25)%22%3EHeadpods%20Pro%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(79%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C45%25%2C30%25)%22%3EBoompods%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(79%2C25%25%2C35%25)%22%3EHeadpods%20Pro%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 67,
+    "title": "Croma Microwave Oven 20L",
+    "brand": "Croma",
+    "category": "Home Appliances",
+    "description": "Croma Microwave Oven 20L. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 35.99,
+    "amount": 34,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(296%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(296%2C25%25%2C35%25)%22%3EMicrowave%20Oven%2020L%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(116%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C45%25%2C30%25)%22%3ECroma%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(116%2C25%25%2C35%25)%22%3EMicrowave%20Oven%2020L%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 68,
+    "title": "Environics Envirocover Phone Case",
+    "brand": "Environics",
+    "category": "Wellness",
+    "description": "Environics Envirocover Phone Case. Mock product in the Wellness category. The original API data is not available.",
+    "price": 24.99,
+    "amount": 41,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(333%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(333%2C25%25%2C35%25)%22%3EEnvirocover%20Phone%20Case%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(153%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C45%25%2C30%25)%22%3EEnvironics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(153%2C25%25%2C35%25)%22%3EEnvirocover%20Phone%20Case%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 69,
+    "title": "Faber Built-in Electric Oven",
+    "brand": "Faber",
+    "category": "Kitchen",
+    "description": "Faber Built-in Electric Oven. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 66.99,
+    "amount": 8,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(10%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(10%2C25%25%2C35%25)%22%3EBuilt-in%20Electric%20Oven%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(190%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C45%25%2C30%25)%22%3EFaber%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(190%2C25%25%2C35%25)%22%3EBuilt-in%20Electric%20Oven%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 70,
+    "title": "Haier 55 Inch 4K Android TV",
+    "brand": "Haier",
+    "category": "Home Appliances",
+    "description": "Haier 55 Inch 4K Android TV. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 115.99,
+    "amount": 15,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(47%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(47%2C25%25%2C35%25)%22%3E55%20Inch%204K%20Android%20TV%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(227%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C45%25%2C30%25)%22%3EHaier%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(227%2C25%25%2C35%25)%22%3E55%20Inch%204K%20Android%20TV%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 71,
+    "title": "Harman Kardon Citation Soundbar",
+    "brand": "Harman",
+    "category": "Audio",
+    "description": "Harman Kardon Citation Soundbar. Mock product in the Audio category. The original API data is not available.",
+    "price": 70.99,
+    "amount": 22,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(84%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(84%2C25%25%2C35%25)%22%3EKardon%20Citation%20Soundbar%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(264%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C45%25%2C30%25)%22%3EHarman%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(264%2C25%25%2C35%25)%22%3EKardon%20Citation%20Soundbar%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 72,
+    "title": "Havells Digital Air Fryer 4L",
+    "brand": "Havells",
+    "category": "Home Appliances",
+    "description": "Havells Digital Air Fryer 4L. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 21.99,
+    "amount": 29,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(121%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(121%2C25%25%2C35%25)%22%3EDigital%20Air%20Fryer%204L%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(301%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C45%25%2C30%25)%22%3EHavells%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(301%2C25%25%2C35%25)%22%3EDigital%20Air%20Fryer%204L%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 73,
+    "title": "Huawei Watch GT 3 Smartwatch",
+    "brand": "Huawei",
+    "category": "Smartphones",
+    "description": "Huawei Watch GT 3 Smartwatch. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 175.99,
+    "amount": 36,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(158%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(158%2C25%25%2C35%25)%22%3EWatch%20GT%203%20Smartwatch%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(338%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C45%25%2C30%25)%22%3EHuawei%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(338%2C25%25%2C35%25)%22%3EWatch%20GT%203%20Smartwatch%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 74,
+    "title": "JBL Charge 5 Bluetooth Speaker",
+    "brand": "JBL",
+    "category": "Audio",
+    "description": "JBL Charge 5 Bluetooth Speaker. Mock product in the Audio category. The original API data is not available.",
+    "price": 31.99,
+    "amount": 43,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(195%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(195%2C25%25%2C35%25)%22%3ECharge%205%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(15%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C45%25%2C30%25)%22%3EJBL%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(15%2C25%25%2C35%25)%22%3ECharge%205%20Bluetooth%20Speaker%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 75,
+    "title": "Jabra Speak 510 Speakerphone",
+    "brand": "Jabra",
+    "category": "Audio",
+    "description": "Jabra Speak 510 Speakerphone. Mock product in the Audio category. The original API data is not available.",
+    "price": 42.99,
+    "amount": 10,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(232%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(232%2C25%25%2C35%25)%22%3ESpeak%20510%20Speakerphone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(52%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C45%25%2C30%25)%22%3EJabra%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(52%2C25%25%2C35%25)%22%3ESpeak%20510%20Speakerphone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 76,
+    "title": "LG Tone Free Wireless Earbuds",
+    "brand": "LG",
+    "category": "Televisions",
+    "description": "LG Tone Free Wireless Earbuds. Mock product in the Televisions category. The original API data is not available.",
+    "price": 315.99,
+    "amount": 17,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(269%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(269%2C25%25%2C35%25)%22%3ETone%20Free%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(89%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C45%25%2C30%25)%22%3ELG%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(89%2C25%25%2C35%25)%22%3ETone%20Free%20Wireless%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 77,
+    "title": "Mi Power Bank 20000mAh",
+    "brand": "Mi",
+    "category": "Smart Home",
+    "description": "Mi Power Bank 20000mAh. Mock product in the Smart Home category. The original API data is not available.",
+    "price": 12.99,
+    "amount": 24,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(306%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(306%2C25%25%2C35%25)%22%3EPower%20Bank%2020000mAh%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(126%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C45%25%2C30%25)%22%3EMi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(126%2C25%25%2C35%25)%22%3EPower%20Bank%2020000mAh%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 78,
+    "title": "Nokia 105 Feature Phone",
+    "brand": "Nokia",
+    "category": "Smartphones",
+    "description": "Nokia 105 Feature Phone. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 70.99,
+    "amount": 31,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(343%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(343%2C25%25%2C35%25)%22%3E105%20Feature%20Phone%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(163%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C45%25%2C30%25)%22%3ENokia%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(163%2C25%25%2C35%25)%22%3E105%20Feature%20Phone%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 79,
+    "title": "OnePlus Buds Pro 2 Earbuds",
+    "brand": "OnePlus",
+    "category": "Smartphones",
+    "description": "OnePlus Buds Pro 2 Earbuds. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 192.99,
+    "amount": 38,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(20%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(20%2C25%25%2C35%25)%22%3EBuds%20Pro%202%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(200%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C45%25%2C30%25)%22%3EOnePlus%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(200%2C25%25%2C35%25)%22%3EBuds%20Pro%202%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 80,
+    "title": "Philips Hue Smart Bulb Starter Kit",
+    "brand": "Philips",
+    "category": "Home Appliances",
+    "description": "Philips Hue Smart Bulb Starter Kit. Mock product in the Home Appliances category. The original API data is not available.",
+    "price": 28.99,
+    "amount": 5,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(57%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(57%2C25%25%2C35%25)%22%3EHue%20Smart%20Bulb%20Starter%20Kit%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(237%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C45%25%2C30%25)%22%3EPhilips%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(237%2C25%25%2C35%25)%22%3EHue%20Smart%20Bulb%20Starter%20Kit%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 81,
+    "title": "Portronics Konnect L Fast Charging Cable",
+    "brand": "Portronics",
+    "category": "Accessories",
+    "description": "Portronics Konnect L Fast Charging Cable. Mock product in the Accessories category. The original API data is not available.",
+    "price": 7.99,
+    "amount": 12,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(94%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(94%2C25%25%2C35%25)%22%3EKonnect%20L%20Fast%20Charging%20Cable%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(274%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C45%25%2C30%25)%22%3EPortronics%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(274%2C25%25%2C35%25)%22%3EKonnect%20L%20Fast%20Charging%20Cable%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 82,
+    "title": "Realme Buds Air 3 Earbuds",
+    "brand": "Realme",
+    "category": "Smartphones",
+    "description": "Realme Buds Air 3 Earbuds. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 87.99,
+    "amount": 19,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(131%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(131%2C25%25%2C35%25)%22%3EBuds%20Air%203%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(311%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C45%25%2C30%25)%22%3ERealme%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(311%2C25%25%2C35%25)%22%3EBuds%20Air%203%20Earbuds%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 83,
+    "title": "Samsung Galaxy Watch 5",
+    "brand": "Samsung",
+    "category": "Smartphones",
+    "description": "Samsung Galaxy Watch 5. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 245.99,
+    "amount": 26,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(168%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(168%2C25%25%2C35%25)%22%3EGalaxy%20Watch%205%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(348%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C45%25%2C30%25)%22%3ESamsung%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(348%2C25%25%2C35%25)%22%3EGalaxy%20Watch%205%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 84,
+    "title": "Skullcandy Hesh 2 Wireless Headphones",
+    "brand": "Skullcandy",
+    "category": "Audio",
+    "description": "Skullcandy Hesh 2 Wireless Headphones. Mock product in the Audio category. The original API data is not available.",
+    "price": 21.99,
+    "amount": 33,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(205%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(205%2C25%25%2C35%25)%22%3EHesh%202%20Wireless%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(25%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C45%25%2C30%25)%22%3ESkullcandy%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(25%2C25%25%2C35%25)%22%3EHesh%202%20Wireless%20Headphones%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 85,
+    "title": "SoundLogic Retro Bluetooth Radio",
+    "brand": "SoundLogic",
+    "category": "Audio",
+    "description": "SoundLogic Retro Bluetooth Radio. Mock product in the Audio category. The original API data is not available.",
+    "price": 9.99,
+    "amount": 40,
+    "rating": 4,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(242%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(242%2C25%25%2C35%25)%22%3ERetro%20Bluetooth%20Radio%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(62%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C45%25%2C30%25)%22%3ESoundLogic%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(62%2C25%25%2C35%25)%22%3ERetro%20Bluetooth%20Radio%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 86,
+    "title": "Wonderchef Prato Electric Kettle",
+    "brand": "Wonderchef",
+    "category": "Kitchen",
+    "description": "Wonderchef Prato Electric Kettle. Mock product in the Kitchen category. The original API data is not available.",
+    "price": 16.99,
+    "amount": 7,
+    "rating": 5,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(279%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(279%2C25%25%2C35%25)%22%3EPrato%20Electric%20Kettle%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(99%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C45%25%2C30%25)%22%3EWonderchef%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(99%2C25%25%2C35%25)%22%3EPrato%20Electric%20Kettle%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  },
+  {
+    "id": 87,
+    "title": "Xiaomi Pad 5 Tablet",
+    "brand": "Xiaomi",
+    "category": "Smartphones",
+    "description": "Xiaomi Pad 5 Tablet. Mock product in the Smartphones category. The original API data is not available.",
+    "price": 140.99,
+    "amount": 14,
+    "rating": 3,
+    "images": [
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(316%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(316%2C25%25%2C35%25)%22%3EPad%205%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E",
+      "data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22600%22%20height%3D%22600%22%3E%3Crect%20width%3D%22600%22%20height%3D%22600%22%20fill%3D%22hsl(136%2C45%25%2C88%25)%22%2F%3E%3Ctext%20x%3D%22300%22%20y%3D%22285%22%20font-family%3D%22sans-serif%22%20font-size%3D%2244%22%20font-weight%3D%22bold%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C45%25%2C30%25)%22%3EXiaomi%3C%2Ftext%3E%3Ctext%20x%3D%22300%22%20y%3D%22335%22%20font-family%3D%22sans-serif%22%20font-size%3D%2222%22%20text-anchor%3D%22middle%22%20fill%3D%22hsl(136%2C25%25%2C35%25)%22%3EPad%205%20Tablet%3C%2Ftext%3E%3C%2Fsvg%3E"
+    ]
+  }
+]
